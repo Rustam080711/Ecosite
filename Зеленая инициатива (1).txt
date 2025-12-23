@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зелёная Инициатива - Сохраним планету вместе</title>
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f9f0;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Шапка сайта */
+        header {
+            background: linear-gradient(to right, #2e7d32, #4caf50);
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            margin-right: 15px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Навигация */
+        nav {
+            background-color: #388e3c;
+            padding: 0.8rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        
+        nav li {
+            margin: 0 1.5rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 0;
+            transition: all 0.3s;
+            border-bottom: 2px solid transparent;
+        }
+        
+        nav a:hover {
+            border-bottom: 2px solid #c8e6c9;
+        }
+        
+        /* Основной контент */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .intro p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 1rem auto;
+        }
+        
+        .highlight {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+        
+        /* Секции */
+        section {
+            margin-bottom: 3rem;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .section-header {
+            background: linear-gradient(to right, #388e3c, #4caf50);
+            color: white;
+            padding: 1.5rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-icon {
+            font-size: 2rem;
+            margin-right: 15px;
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+        }
+        
+        .tips {
+            padding: 1.5rem;
+        }
+        
+        .tip-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+        
+        .tip-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .tip-number {
+            background-color: #4caf50;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+            font-weight: bold;
+        }
+        
+        .tip-content h3 {
+            color: #2e7d32;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Призыв к действию */
+        .call-to-action {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: linear-gradient(to right, #2e7d32, #388e3c);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 3rem;
+        }
+        
+        .call-to-action h2 {
+            margin-bottom: 1.5rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: #2e7d32;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 1rem;
+            transition: all 0.3s;
+            border: 2px solid white;
+        }
+        
+        .cta-button:hover {
+            background-color: transparent;
+            color: white;
+        }
+        
+        /* Футер */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: #c8e6c9;
+            text-decoration: none;
+            margin: 0 1rem;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        .copyright {
+            margin-top: 1.5rem;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.3rem 0;
+            }
+            
+            .tip-item {
+                flex-direction: column;
+            }
+            
+            .tip-number {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">🌱</div>
+            <h1>Зелёная Инициатива</h1>
+        </div>
+        <p class="tagline">Информационный портал о простых способах сохранения экологии на Земле</p>
+    </header>
+    
+    <!-- Навигация -->
+    <nav>
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#home">В быту</a></li>
+            <li><a href="#home">В городе</a></li>
+            <li><a href="#home">На природе</a></li>
+            <li><a href="#home">Привычки</a></li>
+            <li><a href="#home">Присоединиться</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Основной контент -->
+    <main class="container">
+        <!-- Введение -->
+        <section class="intro" id="home">
+            <h2>Каждый день — новый шаг к сохранению планеты</h2>
+            <p>Мы верим, что <span class="highlight">небольшие изменения в повседневной жизни</span> каждого человека могут привести к значительным позитивным переменам для нашей планеты.</p>
+            <p>На этом сайте мы собрали простые и доступные способы поддержания экологии, которые может выполнить каждый — <span class="highlight">без специальных устройств и затрат</span>.</p>
+        </section>
+        
+        <!-- Секция "В быту" -->
+        <section id="household">
+            <div class="section-header">
+                <div class="section-icon">🏠</div>
+                <h2>В быту</h2>
+            </div>
+            <div class="tips">
+                <div class="tip-item">
+                    <div class="tip-number">1</div>
+                    <div class="tip-content">
+                        <h3>Экономия воды</h3>
+                        <p>Выключайте воду, когда чистите зубы или намыливаетесь в душе. Собирайте холодную воду (пока ждёте горячую) для полива растений.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">2</div>
+                    <div class="tip-content">
+                        <h3>Разумное энергопотребление</h3>
+                        <p>Максимально используйте естественное освещение. Выключайте свет, выходя из комнаты. Отключайте зарядные устройства и технику из розетки, когда они не используются.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">3</div>
+                    <div class="tip-content">
+                        <h3>Сортировка отходов</h3>
+                        <p>Организуйте дома несколько контейнеров (хотя бы для бумаги, пластика, стекла и металла). Важно ополаскивать тару перед сдачей.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">4</div>
+                    <div class="tip-content">
+                        <h3>Переиспользование вещей</h3>
+                        <p>Давайте вещам вторую жизнь: старые футболки — в тряпки для уборки, стеклянные банки — под хранение продуктов, контейнеры от еды — под рассаду.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Секция "В городе" -->
+        <section id="city">
+            <div class="section-header">
+                <div class="section-icon">🏙️</div>
+                <h2>В городе</h2>
+            </div>
+            <div class="tips">
+                <div class="tip-item">
+                    <div class="tip-number">1</div>
+                    <div class="tip-content">
+                        <h3>Альтернатива автомобилю</h3>
+                        <p>Чаще ходите пешком, используйте велосипед, самокат или общественный транспорт вместо личного автомобиля для коротких поездок.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">2</div>
+                    <div class="tip-content">
+                        <h3>Ответственное поведение</h3>
+                        <p>Не бросайте на землю фантики, окурки, бутылки. Несите мусор до урны или до дома. Собирайте и сдавайте батарейки, лампочки в специальные пункты приема.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">3</div>
+                    <div class="tip-content">
+                        <h3>Совместные поездки</h3>
+                        <p>Договаривайтесь с коллегами или соседями о совместных поездках на работу (car pooling).</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">4</div>
+                    <div class="tip-content">
+                        <h3>Экологичный досуг</h3>
+                        <p>Посещайте библиотеки (вместо покупки новых книг), обменивайтесь книгами с друзьями, ходите на лекции и выставки, связанные с природой.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Секция "На природе" -->
+        <section id="nature">
+            <div class="section-header">
+                <div class="section-icon">🌳</div>
+                <h2>На природе</h2>
+            </div>
+            <div class="tips">
+                <div class="tip-item">
+                    <div class="tip-number">1</div>
+                    <div class="tip-content">
+                        <h3>Правило «Не оставляй следов»</h3>
+                        <p>Забирайте с собой весь мусор, включая органический (огрызки и кожура разлагаются годами). Уносите не только свой, но и чужой мусор, если это возможно.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">2</div>
+                    <div class="tip-content">
+                        <h3>Берегите флору и фауну</h3>
+                        <p>Не срывайте редкие цветы, не ломайте ветки. Не трогайте, не пугайте и не забирайте домой диких животных. Ходите по существующим тропинкам.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">3</div>
+                    <div class="tip-content">
+                        <h3>Безопасный костер</h3>
+                        <p>Разводите огонь только в специально отведенных местах или на старых кострищах. Тщательно тушите костер, заливая водой и засыпая землей.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">4</div>
+                    <div class="tip-content">
+                        <h3>Тихий отдых</h3>
+                        <p>Старайтесь не включать громкую музыку, чтобы не нарушать акустическую среду обитания животных и не мешать другим отдыхающим.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Секция "Личные привычки" -->
+        <section id="habits">
+            <div class="section-header">
+                <div class="section-icon">🌟</div>
+                <h2>Личные привычки и просвещение</h2>
+            </div>
+            <div class="tips">
+                <div class="tip-item">
+                    <div class="tip-number">1</div>
+                    <div class="tip-content">
+                        <h3>Осознанный гардероб</h3>
+                        <p>Покупайте меньше, но качественнее. Отдавайте предпочтение одежде из натуральных материалов. Отдавайте ненужную одежду нуждающимся.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">2</div>
+                    <div class="tip-content">
+                        <h3>Экономия бумаги</h3>
+                        <p>Используйте обе стороны листа для записей. Отказывайтесь от бумажных чеков в магазинах (просите электронный).</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">3</div>
+                    <div class="tip-content">
+                        <h3>Личный пример</h3>
+                        <p>Делитесь своими простыми эко-привычками с друзьями и семьей (без назидания). Показывайте на своем примере, что это легко и доступно.</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">4</div>
+                    <div class="tip-content">
+                        <h3>Участие в акциях</h3>
+                        <p>Принимайте участие в городских или районных уборках, посадках деревьев. Даже небольшая помощь имеет значение.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Призыв к действию -->
+        <section class="call-to-action">
+            <h2>Присоединяйтесь к Зелёной Инициативе!</h2>
+            <p>Начните с одного-двух простых действий из нашего списка. Расскажите о них друзьям и близким.</p>
+            <p>Вместе мы можем сделать нашу планету чище и здоровее для будущих поколений.</p>
+            <a href="#" class="cta-button">Начать меняться сегодня</a>
+        </section>
+    </main>
+    
+    <!-- Футер -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <div class="logo-icon">🌍</div>
+                <h3>Зелёная Инициатива</h3>
+            </div>
+            <p>Информационный портал о сохранении экологии простыми методами</p>
+            <div class="footer-links">
+                <a href="#household">В быту</a>
+                <a href="#city">В городе</a>
+                <a href="#nature">На природе</a>
+                <a href="#habits">Личные привычки</a>
+            </div>
+            <p class="copyright">© 2023 Зелёная Инициатива. Все права защищены. Сайт создан в образовательных целях.</p>
+        </div>
+    </footer>
+</body>
+</html>
